@@ -1,3 +1,3 @@
 # Generated code mockups
-- [Log In (v0)](https://discord.com/channels/1204030309931425872/1204042023024328765/1204042025582985277)
-- [Sign Up (v6)](https://discord.com/channels/1204030309931425872/1204042023024328765/1204042025582985277)
+- [Log In (v0)](https://v0.dev/r/fq9inQV7P9O)
+- [Sign Up (v6)](https://v0.dev/r/fq9inQV7P9O)
