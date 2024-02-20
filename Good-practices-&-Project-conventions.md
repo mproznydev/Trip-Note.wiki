@@ -58,7 +58,7 @@
 
 # Export
 
-  - Export right at the declaration line
+  - Export things right at the declaration line
 
     - Bad
       ```ts
