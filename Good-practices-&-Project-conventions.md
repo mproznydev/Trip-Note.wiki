@@ -55,6 +55,20 @@
     ```ts
     function getPokemonList() {
     ```
+# Import
+
+- Use configured absolute path import `@/` instead of relative paths `./`, `../../` etc
+
+  - Bad
+    ```ts
+    import { getPokemon } from "./lib/util"
+    ```
+
+  - Good
+    ```ts
+    import { getPokemon } from "@/lib/util"
+    ```
+
 
 # Export
 
